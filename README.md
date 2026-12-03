@@ -4,6 +4,9 @@ Sistema em Python que simula o ciclo completo de um atendimento veterinário: ca
 
 Todas as estruturas de dados (lista encadeada, fila, pilha e árvore) foram implementadas do zero, sem usar estruturas prontas do Python para resolver o problema. Apenas a biblioteca padrão é utilizada (`datetime`).
 
+## Demonstração em Vídeo
+https://youtu.be/myfwKYaPVVg
+
 ## Como executar
 
 Requisito: Python 3, sem dependências externas.
